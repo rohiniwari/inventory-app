@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import { createRoot } from "react-dom/client";
 
-const API_URL = "https://your-backend-url.onrender.com";
+const API_URL = "https://inventory-app-zs1y.onrender.com";
 
 function App() {
   const [data, setData] = useState([]);
